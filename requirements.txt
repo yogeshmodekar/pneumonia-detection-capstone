@@ -1,8 +1,8 @@
 streamlit==1.51.0
-tensorflow==2.21.0
-numpy==2.3.5
+tensorflow-cpu==2.21.0
+numpy
 pydicom==3.0.2
-opencv-python-headless==5.1.0
+opencv-python-headless==5.1.0.95
 Pillow
 scikit-learn
 pandas
